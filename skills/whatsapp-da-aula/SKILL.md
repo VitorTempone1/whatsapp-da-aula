@@ -18,13 +18,23 @@ O que o aluno digitou depois do comando: $ARGUMENTS
 
 Se o nome do aluno não veio depois do comando, faça uma pergunta só: "Qual é o seu nome?" E espere.
 
-## 2. Escolha o caminho
+## 2. Prepare o computador (só na primeira vez)
 
-Primeiro caminho: o Claude no Chrome. Use se as ferramentas dele (as que começam com `mcp__claude-in-chrome__`) existem nesta sessão e a extensão está conectada.
+Confira o que já está pronto e deixe o resto ligado, para esta aula e para as próximas. Instalar extensão e dar permissão no sistema exige o clique do aluno: o Chrome e o sistema não deixam nenhum programa fazer isso por ele. Por isso você abre a página certa, diz exatamente onde clicar, espera ele dizer "pronto" e confere. Um item por vez.
 
-Segundo caminho: o uso do computador. Se o Claude no Chrome não estiver disponível, mas o uso do computador estiver (ferramentas `mcp__computer-use__` ou equivalentes), use para mexer na janela do Chrome que já está com o WhatsApp Web aberto. Não mexa em nenhum outro aplicativo.
+**a) O Chrome.** Confira se o Google Chrome está instalado (no Mac: `open -Ra "Google Chrome"`; no Windows: procure `chrome.exe` em Program Files). Se não estiver, abra https://www.google.com/chrome/ e peça que ele baixe e instale. Espere o "pronto".
 
-Nenhum dos dois disponível? Pare e diga: "Não consigo mexer no seu Chrome. Veja a parte 'Antes de usar' do README deste repositório e me chame de novo."
+**b) A extensão Claude in Chrome.** Se as ferramentas `mcp__claude-in-chrome__` já existem nesta sessão, pule. Se não, abra no Chrome a página https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn (no Mac: `open -a "Google Chrome" <link>`; no Windows: `start chrome <link>`) e diga: "Clique em Usar no Chrome (ou Adicionar ao Chrome), confirme, entre com a MESMA conta do Claude deste app, e fixe a extensão no ícone do quebra-cabeça. Me diga pronto." Depois do pronto, tente usar a extensão. Se as ferramentas ainda não aparecerem nesta conversa, diga: "A extensão está instalada. Abra uma conversa nova e chame /whatsapp-da-aula de novo." E pare.
+
+**c) O uso do computador (reserva, para quando a extensão falhar).** Diga ao aluno: "Agora vamos ligar a reserva. No app Claude, abra as Configurações, procure Este computador (ou Recursos) e ative Usar o computador." No Mac, abra também os dois painéis de permissão, um de cada vez, e peça que ele ligue o Claude em cada um:
+- `open "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"` (Acessibilidade)
+- `open "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture"` (Gravação de Tela)
+
+No Windows não há permissão extra. Se ele não quiser ligar a reserva agora, siga sem ela.
+
+Nunca mude configuração do sistema por comando, nunca instale nada fora destes três itens e nunca peça senha.
+
+**Qual caminho usar agora:** o Claude in Chrome, se ele funciona nesta sessão. Se não, o uso do computador, só na janela do Chrome com o WhatsApp Web, sem mexer em nenhum outro aplicativo. Se nenhum dos dois funcionar depois da preparação, pare e diga o que faltou.
 
 Todas as regras abaixo valem igual nos dois caminhos.
 

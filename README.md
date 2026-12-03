@@ -11,6 +11,8 @@ Uma skill do Claude Code feita só para a aula do Encontro 3 da Mentoria JurisLa
 
 ## Antes de usar
 
+Na primeira vez, a própria skill confere o que falta e guia você: abre a página da extensão e os painéis de permissão, e espera o seu clique em cada um. Depois disso, fica tudo ligado para as próximas vezes. Se preferir fazer antes, os passos estão abaixo.
+
 Para todos:
 
 - Use o navegador Chrome.
