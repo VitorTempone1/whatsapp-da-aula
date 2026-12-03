@@ -26,11 +26,11 @@ Confira o que já está pronto e deixe o resto ligado, para esta aula e para as 
 
 **b) A extensão Claude in Chrome.** Se as ferramentas `mcp__claude-in-chrome__` já existem nesta sessão, pule. Se não, abra no Chrome a página https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn (no Mac: `open -a "Google Chrome" <link>`; no Windows: `start chrome <link>`) e diga: "Clique em Usar no Chrome (ou Adicionar ao Chrome), confirme, entre com a MESMA conta do Claude deste app, e fixe a extensão no ícone do quebra-cabeça. Me diga pronto." Depois do pronto, tente usar a extensão. Se as ferramentas ainda não aparecerem nesta conversa, diga: "A extensão está instalada. Abra uma conversa nova e chame /whatsapp-da-aula de novo." E pare.
 
-**c) O uso do computador (reserva, para quando a extensão falhar).** Diga ao aluno: "Agora vamos ligar a reserva. No app Claude, abra as Configurações, procure Este computador (ou Recursos) e ative Usar o computador." No Mac, abra também os dois painéis de permissão, um de cada vez, e peça que ele ligue o Claude em cada um:
+**c) O uso do computador (obrigatório, mesmo que a extensão já funcione).** Todo aluno da mentoria deixa o uso do computador ligado: ele serve para esta skill e para as próximas aulas. Diga ao aluno: "Agora vamos ligar o uso do computador. No app Claude, abra as Configurações, procure Este computador (ou Recursos) e ative Usar o computador." No Mac, abra também os dois painéis de permissão, um de cada vez, e peça que ele ligue o Claude em cada um:
 - `open "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"` (Acessibilidade)
 - `open "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture"` (Gravação de Tela)
 
-No Windows não há permissão extra. Se ele não quiser ligar a reserva agora, siga sem ela.
+No Windows não há permissão extra. Espere o "pronto" de cada passo. Se ele não conseguir achar a opção, mostre a tela e ajude; não siga para o envio sem este item ligado.
 
 Nunca mude configuração do sistema por comando, nunca instale nada fora destes três itens e nunca peça senha.
 
